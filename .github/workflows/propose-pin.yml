@@ -1,0 +1,45 @@
+name: Propose public runtime pin
+
+# Run by hand after the release operator has delivered a runtime version to
+# orkmeter.com. It reads the delivered release back, checks every runtime
+# binary against the release manifest, and opens a pull request that pins it.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Delivered runtime version, for example 0.2.0
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  propose:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check the pin script
+        run: python3 -I -B -m unittest discover -s tests -p 'test_*.py'
+      - name: Read the delivered release back and pin it
+        env:
+          VERSION: ${{ inputs.version }}
+        run: python3 -I -B scripts/sync_pin.py "$VERSION"
+      - name: Open the pull request
+        env:
+          VERSION: ${{ inputs.version }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="pin/runtime-$VERSION"
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add release.json
+          git commit -m "Pin OpenCode runtime $VERSION"
+          git push -u origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Pin OpenCode runtime $VERSION" \
+            --body "Every runtime binary served from orkmeter.com for $VERSION matches the release manifest."

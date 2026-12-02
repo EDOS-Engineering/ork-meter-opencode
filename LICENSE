@@ -1,0 +1,38 @@
+Copyright (c) 2026 Enterprise DevOps Solutions LLC ("EDOS").
+All rights reserved, except as expressly provided below.
+
+EDOS PROPRIETARY SOFTWARE
+
+This notice applies to the EDOS-owned portions of Ork Meter for
+opencode, including its public installer, Python package, hooks,
+local relay, scripts, documentation, and the Ork Meter helper
+runtime bundled with or downloaded by it (the "Software").
+Third-party components, including those listed in
+THIRD_PARTY_NOTICES.txt, are not part of the Software.
+
+Subject to the applicable Ork Meter Terms of Service at
+https://orkmeter.com/terms, or a separate written agreement with
+EDOS, EDOS grants authorised users a limited, non-exclusive,
+revocable, non-transferable licence to download, install,
+configure, execute, and update the Software, and make copies
+reasonably necessary for those purposes, solely for their
+individual use or authorised internal business use with the
+Ork Meter Service.
+
+Features remain subject to the applicable account and plan
+requirements. Except as expressly permitted by those terms,
+a separate written agreement, applicable third-party licences,
+or applicable law, no permission is granted to modify,
+redistribute, sublicense, or sell the Software.
+
+Third-party components remain subject to their respective
+licences and notices. This notice does not restrict rights
+granted under those licences.
+
+Warranties, liability, termination, and disputes are governed
+by the applicable Ork Meter Terms of Service or a separate
+written agreement with EDOS. This notice does not affect your
+ownership of your data or of outputs saved on your systems.
+In a conflict concerning EDOS-owned Software, the separate
+written agreement controls, followed by the applicable Terms
+of Service, followed by this notice.

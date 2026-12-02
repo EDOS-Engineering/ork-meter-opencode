@@ -1,0 +1,4 @@
+This repository contains no third-party code.
+
+Each runtime release is delivered with the notices and licence texts of the
+third-party components compiled into its binaries.
