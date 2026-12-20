@@ -1,32 +1,32 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "base": "https://orkmeter.com/releases/opencode/",
-  "commit": "8e1e684fe7eea317e3cfe9dc771531adc9c12972",
+  "commit": "e491063494203281f3f347c62cd65224fd77a69c",
   "assets": {
     "darwin-amd64": {
       "file": "ork-meter-opencode-runtime-darwin-amd64",
-      "sha256": "2d0a70506b716d01aade10211286a875a61ec67f3a99de1c8bb8a43cf70d5d38",
-      "size": 15760672
+      "sha256": "0a441b33bb645441e729e4e0b2c463697a1891f72528509a3d2612a086268a2d",
+      "size": 15764768
     },
     "darwin-arm64": {
       "file": "ork-meter-opencode-runtime-darwin-arm64",
-      "sha256": "979d00a4d6fe804ac694a262f763975d95eea41a55d8733903a06e8f1f81b290",
+      "sha256": "0bf851ddf49f11920e9e067d553d0c8ae205b17d2cc2114cab6be76fe777ae0a",
       "size": 14924978
     },
     "linux-amd64": {
       "file": "ork-meter-opencode-runtime-linux-amd64",
-      "sha256": "1203a776d33681b17fe9296f534625e2bd47f59684c1712a44c6d33da3cfd26b",
-      "size": 16007328
+      "sha256": "7d3c04e2dcddb8a1f3d2a69543038460e0e6314d4901b89c79d1c4da3eb8a086",
+      "size": 16011424
     },
     "linux-arm64": {
       "file": "ork-meter-opencode-runtime-linux-arm64",
-      "sha256": "9fe221614ce397f39c8264c488dc01183cbd70814fe45617da5bc85e1d71b910",
+      "sha256": "67a220f50198836b15f63cd43a582fdedc33c5f0a7e77240af37347c0d40a2d7",
       "size": 15138976
     },
     "windows-amd64": {
       "file": "ork-meter-opencode-runtime-windows-amd64.exe",
-      "sha256": "cff222922ab5445836be33ccb6d7867a43111fa5dbe57009732e50092c3ea1d4",
-      "size": 15821824
+      "sha256": "e7a4e6e59c5193d954ce1cc8da333e7d0b08ed4cbc657618a2cfe78ceb9defea",
+      "size": 15824896
     }
   }
 }
